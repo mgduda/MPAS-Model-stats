@@ -1,0 +1,11 @@
+url_path,views_total,views_unique
+/MPAS-Dev/MPAS-Model,245,135
+/MPAS-Dev/MPAS-Model/pulls,123,27
+/MPAS-Dev/MPAS-Model/pull/1393,54,11
+/MPAS-Dev/MPAS-Model/releases,47,30
+/MPAS-Dev/MPAS-Model/pull/1565,37,21
+/MPAS-Dev/MPAS-Model/issues,27,13
+/MPAS-Dev/MPAS-Model/releases/tag/v8.4.2,22,19
+/MPAS-Dev/MPAS-Model/tree/master/src,22,13
+/MPAS-Dev/MPAS-Model/blob/v8.4.2/src/core_atmosphere/dynamics/mpas_atm_time_integration.F,16,10
+/MPAS-Dev/MPAS-Model/pull/1113,15,4
